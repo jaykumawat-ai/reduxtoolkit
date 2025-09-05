@@ -1,0 +1,28 @@
+#counter-box {
+  text-align: center;
+  margin-top: 50px;
+  border: solid;
+  width: 300px;
+  background: white;
+  font-size: 40px;
+}
+
+#counter-box h1 {
+  font-size: 40px;
+  color: #333;
+}
+
+#counter-box button {
+  margin: 5px;
+  padding: 8px 15px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  background: #4caf50;
+  color: white;
+  cursor: pointer;
+}
+
+#counter-box button:hover {
+  background: #45a049;
+}

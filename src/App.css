@@ -1,0 +1,29 @@
+.app-container {
+  display: flex;
+  height: 100vh; /* full screen height */
+}
+
+/* Left Side */
+.left-section {
+  flex: 1; /* take 1 part */
+  border-right: 1px solid #ccc;
+  padding: 10px;
+}
+
+/* Right Side */
+.right-section {
+  flex: 2; /* take 2 parts */
+  display: flex;
+  flex-direction: column;
+}
+
+.right-section .top {
+  flex: 1;
+  border-bottom: 1px solid #ccc;
+  padding: 10px;
+}
+
+.right-section .bottom {
+  flex: 1;
+  padding: 10px;
+}
